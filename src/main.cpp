@@ -94,7 +94,7 @@ int main() {
 
     auto renderer = Renderer(layout, [&] {
         return vbox({
-            text(" --- C++23 Task Manager --- ") | bold | color(Color::Cyan) | center,
+            text(" --- Task Manager --- ") | bold | color(Color::Cyan) | center,
             separator(),
             task_list->Render() | vscroll_indicator | frame | flex,
             separator(),
